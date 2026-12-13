@@ -6,6 +6,15 @@ Aura, the studio’s chat assistant, answers project questions and accepts floor
 
 [Visit luxespaces.ae](https://luxespaces.ae/)
 
+## What I built
+
+I built LuxeSpaces for a Dubai interior design studio so visitors could explore its work, estimate project costs, and request a consultation in one visit.
+
+- **Portfolio and gallery.** Visitors can browse selected commissions, explore interior photography in the hero carousel, and use a before-and-after slider to compare a bare room with the finished interior. I adapted the layout and controls for phones.
+- **Project cost estimator.** The estimator gives visitors a rough budget based on floor area, finish level, and whether they’re furnishing the space or changing the layout.
+- **Consultations and emails.** The form rejects appointments in the past and time slots that have already been requested. The client gets a personalised confirmation, and the studio receives the enquiry details with buttons to reply by email or call the client. I chose to save each enquiry before sending the emails so a delivery failure doesn’t discard the request.
+- **WhatsApp and Aura.** Visitors can message the studio directly on WhatsApp or ask Aura questions while they browse. They can also upload a floorplan through Aura for studio review and include its reference in their enquiry.
+
 ## Photography
 
 - [Interiors above the city by Sophie Peng](https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-large-window-HaP28Y3ZGSg)
