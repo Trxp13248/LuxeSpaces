@@ -2,7 +2,7 @@
 
 LuxeSpaces is a Dubai interior design studio. I built the site to show our work and give clients a straightforward way to start a project. They can browse selected commissions, compare a room before and after its fit-out, get an idea of project costs, and request a consultation.
 
-Aura, the studio’s chat assistant, answers project questions and accepts floorplans for studio review. The enquiry form sends a confirmation to the client and a copy of the details to the studio when email is configured.
+Aura, the studio’s chat assistant, answers project questions and accepts floorplans for studio review. The enquiry form sends a confirmation to the client and a copy of the details to the studio.
 
 [Visit luxespaces.ae](https://luxespaces.ae/)
 
