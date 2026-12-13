@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: luxespaces
+    runtime: node
+    plan: starter
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /healthz
+    disk:
+      name: studio-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: '24'
+      - key: NODE_ENV
+        value: production
+      - key: STUDIO_DATA_DIR
+        value: /var/data
+      - key: RESEND_API_KEY
+        sync: false
+      - key: STUDIO_EMAIL_FROM
+        value: 'LuxeSpaces Studio <concierge@mail.luxespaces.ae>'
+      - key: STUDIO_EMAIL_TO
+        value: contact@luxespaces.ae

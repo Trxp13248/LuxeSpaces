@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 219 55% 6%;
+    --foreground: 210 17% 98%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 17% 98%;
+    --popover: 222 47% 11%;
+    --popover-foreground: 210 17% 98%;
+    --primary: 22 79% 81%;
+    --primary-foreground: 219 55% 6%;
+    --secondary: 222 47% 16%;
+    --secondary-foreground: 210 17% 98%;
+    --muted: 222 47% 16%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 19 70% 63%;
+    --accent-foreground: 219 55% 6%;
+    --destructive: 13 82% 68%;
+    --destructive-foreground: 219 55% 6%;
+    --border: 22 79% 81% / 0.15;
+    --input: 22 79% 81% / 0.2;
+    --ring: 22 79% 81%;
+    --chart-1: 22 79% 81%;
+    --chart-2: 19 70% 63%;
+    --chart-3: 210 17% 98%;
+    --chart-4: 215 20% 65%;
+    --chart-5: 222 47% 16%;
+    --radius: 0.125rem;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 40% 8%;
+    --sidebar-primary: 34 28% 57%;
+    --sidebar-primary-foreground: 220 40% 8%;
+    --sidebar-accent: 36 25% 94%;
+    --sidebar-accent-foreground: 220 40% 8%;
+    --sidebar-border: 38 27% 87%;
+    --sidebar-ring: 34 28% 57%;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-midnight text-alabaster font-body antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background: rgba(245, 196, 168, 0.28);
+    color: #f8f9fa;
+  }
+
+  :focus-visible {
+    outline: 2px solid #f5c4a8;
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #070d18;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #16223d;
+    border-radius: 99px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e2875d;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-sans text-[10px] font-semibold uppercase tracking-[0.28em];
+    color: #f5c4a8;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-midnight-line;
+  }
+
+  .field-label {
+    @apply font-sans text-[10px] font-semibold uppercase tracking-[0.22em] text-ash;
+  }
+
+  .field-input {
+    @apply w-full bg-midnight border border-midnight-line px-4 py-3 text-sm text-alabaster placeholder:text-ash/60;
+    transition: border-color 200ms ease, box-shadow 200ms ease;
+  }
+
+  @media (max-width: 767px) {
+    .field-input {
+      font-size: 16px;
+    }
+  }
+
+  .field-input:focus {
+    border-color: #f5c4a8;
+    box-shadow: 0 0 0 1px #f5c4a8;
+    outline: none;
+  }
+
+  .luxe-card {
+    @apply border border-midnight-line bg-midnight-elevated;
+  }
+}
+
+/* Range slider — antique gold thumb on a hairline track */
+input[type="range"].luxe-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: rgba(245, 196, 168, 0.35);
+  outline: none;
+}
+input[type="range"].luxe-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #e2875d;
+  border: 3px solid #070d18;
+  box-shadow: 0 0 0 1px #e2875d, 0 2px 10px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+input[type="range"].luxe-range::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #f5c4a8;
+}
+input[type="range"].luxe-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #e2875d;
+  border: 3px solid #070d18;
+  box-shadow: 0 0 0 1px #e2875d;
+  cursor: pointer;
+}
